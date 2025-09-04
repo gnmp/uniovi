@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Water Reminder</string>
+    <string name="app_title">Water Reminder</string>
+    <string name="today_s_intake">Today\'s Intake</string>
+    <string name="add_glass">Add Glass (250ml)</string>
+    <string name="add_bottle">Add Bottle (500ml)</string>
+    <string name="settings">Settings</string>
+</resources>
